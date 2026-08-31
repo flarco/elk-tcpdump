@@ -1,5 +1,7 @@
+
+
 # elk-tcpdump
-Code to aggregate tcpdump traffic and send to ELK (Elasticsearch-Logstach-Kibana)
+Code to aggregate tcpdump traffic and send to ELK (Elasticsearch-Logstash-Kibana)
 
 This allows one to capture a host's network traffic statistics:
   - Source IP/Host/Port to Target IP/Host/Port
